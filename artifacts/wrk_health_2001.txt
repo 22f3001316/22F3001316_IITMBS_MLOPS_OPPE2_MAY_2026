@@ -1,0 +1,14 @@
+Running 30s test @ http://34.47.175.35/live_check
+  4 threads and 2001 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   959.08ms    1.30s    9.98s    90.11%
+    Req/Sec   166.28    142.82   830.00     70.28%
+  Latency Distribution
+     50%  616.45ms
+     75%    1.02s 
+     90%    2.18s 
+     99%    7.77s 
+  11666 requests in 30.02s, 1.59MB read
+  Socket errors: connect 0, read 3234, write 233307, timeout 220
+Requests/sec:    388.61
+Transfer/sec:     54.27KB

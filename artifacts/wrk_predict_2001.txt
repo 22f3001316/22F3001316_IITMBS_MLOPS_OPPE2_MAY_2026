@@ -1,0 +1,14 @@
+Running 30s test @ http://34.47.175.35/predict
+  4 threads and 2001 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     4.92s     1.42s    9.98s    71.33%
+    Req/Sec    42.74     41.30   320.00     85.89%
+  Latency Distribution
+     50%    4.79s 
+     75%    5.79s 
+     90%    6.74s 
+     99%    8.99s 
+  3537 requests in 30.09s, 604.47KB read
+  Socket errors: connect 0, read 1282, write 107961, timeout 237
+Requests/sec:    117.54
+Transfer/sec:     20.09KB
