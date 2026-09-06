@@ -1,0 +1,104 @@
+{
+  "training_rows": 293,
+  "prediction_rows": 100,
+  "features_checked": 13,
+  "drift_threshold": {
+    "KS_numeric_p_value": 0.05,
+    "categorical_TV_distance": 0.2
+  },
+  "drifted_features": [],
+  "num_drifted_features": 0,
+  "results": [
+    {
+      "feature": "age",
+      "test": "KS_test",
+      "statistic": 0.061535836177474434,
+      "p_value": 0.9195986593442124,
+      "drift_detected": false
+    },
+    {
+      "feature": "gender",
+      "test": "distribution_difference",
+      "statistic": 0.110580204778157,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "cp",
+      "test": "distribution_difference",
+      "statistic": 0.019351535836177478,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "trestbps",
+      "test": "KS_test",
+      "statistic": 0.06819112627986346,
+      "p_value": 0.8494413801056082,
+      "drift_detected": false
+    },
+    {
+      "feature": "chol",
+      "test": "KS_test",
+      "statistic": 0.07921501706484642,
+      "p_value": 0.70035999020314,
+      "drift_detected": false
+    },
+    {
+      "feature": "fbs",
+      "test": "distribution_difference",
+      "statistic": 0.013242320819112668,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "restecg",
+      "test": "distribution_difference",
+      "statistic": 0.05146757679180889,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "thalach",
+      "test": "KS_test",
+      "statistic": 0.08440273037542662,
+      "p_value": 0.6251906382906343,
+      "drift_detected": false
+    },
+    {
+      "feature": "exang",
+      "test": "distribution_difference",
+      "statistic": 0.061058020477815694,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "oldpeak",
+      "test": "KS_test",
+      "statistic": 0.05576791808873721,
+      "p_value": 0.9615851120302626,
+      "drift_detected": false
+    },
+    {
+      "feature": "slope",
+      "test": "distribution_difference",
+      "statistic": 0.044163822525597266,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "ca",
+      "test": "distribution_difference",
+      "statistic": 0.07133105802047779,
+      "p_value": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "thal",
+      "test": "distribution_difference",
+      "statistic": 0.08249146757679181,
+      "p_value": null,
+      "drift_detected": false
+    }
+  ]
+}
