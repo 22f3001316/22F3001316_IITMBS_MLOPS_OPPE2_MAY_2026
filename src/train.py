@@ -17,7 +17,7 @@ df = df.dropna().copy()
 
 print("Cleaned shape:", df.shape)
 
-X = df.drop("target", axis=1)
+X = df.drop(["target", "sno"], axis=1)
 y = df["target"]
 
 X_train, X_test, y_train, y_test = train_test_split(
